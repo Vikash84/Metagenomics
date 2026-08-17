@@ -174,6 +174,16 @@ fedD
 fedE
 fedF
 
+# K88/F4 encoding genes
+faeA
+faeB
+faeC
+faeD
+faeE
+faeJ
+faeI
+faeJ
+
 
 abricate --summary *tab > summary.tab
 vk_abricate_to_phandango.py -i summary.tab -o summary -c 70
