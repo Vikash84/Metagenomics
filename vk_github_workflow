@@ -51,6 +51,14 @@ https://github.com/Gian77/Demultiplex-USEARCH
 https://genomicsaotearoa.github.io/Workshop-Bash_Scripting_And_HPC_Job_Scheduler/4_IntroductiontoHPC/#hpc-architectures
 https://github.com/dhoconno/lungfish-genome-explorer   
 https://github.com/joshuaowalker/speconsense   ..... Specimen sequence read clustering and consensus generation
+https://github.com/yosuken/ccfind  ... circular complete genome finder
+https://github.com/yosuken/CountMappedReads2 ... NGS read mapping, count reads and calculate normalized abundance
+https://github.com/DrKaiyangZheng/VITAP ... The viral taxonomic assignment pipeline
+https://github.com/Ying-Lab/ViTax ... virus taxonomy classification tool
+https://github.com/Moranfel/ViraLong-ID ... Fast viral identification from long reads and global phylogeny pipeline
+https://github.com/filiperomero2/ViralUnity ... metagenomics and reference-based consensus assembly for Illumina and Nanopore data
+
+
 
 https://qasim-hussain-code.github.io/#top
 https://github.com/Menukabh/WGS-analysis-of-Listeria/tree/main
