@@ -57,6 +57,18 @@ https://github.com/DrKaiyangZheng/VITAP ... The viral taxonomic assignment pipel
 https://github.com/Ying-Lab/ViTax ... virus taxonomy classification tool
 https://github.com/Moranfel/ViraLong-ID ... Fast viral identification from long reads and global phylogeny pipeline
 https://github.com/filiperomero2/ViralUnity ... metagenomics and reference-based consensus assembly for Illumina and Nanopore data
+https://github.com/pengkenlim/ViralGenomeEpi ... de-novo viral genome assembly, phylogenetics, and epidemiological cluster tracking
+https://github.com/sanger-pathogens/gemsweep ... Nextflow pipeline for deconvoluting mixed sample reads into bins with strain-level resolution.
+https://github.com/cidgoh/bacpaq ... Bacterial Genomics workflow for short(Illumina) and long-read (Oxford Nanopore) sequencing data
+https://github.com/microbialds/NanoVI ... full-length 16S rRNA reads sequenced on Oxford Nanopore.
+https://github.com/gene2dis/mgap ... MGAP is a bioinformatics best-practice analysis pipeline for Microbial Genome Analysis.
+https://github.com/gene2dis/BugBuster ... Repository for general metagenomics Nextflow pipeline
+https://github.com/jsede/Viromics ... Reproducible Nextflow DSL2 viral amplicon WGS pipeline and zero-database genomic epidemiology dashboard for Illumina & ONT
+https://app.viromics.group/wiki
+https://github.com/jsede/viralphy ... Zero-upload, client-side viral phylogenetics and genome workbench with editable vector PDF and lossless LZW TIFF export
+https://github.com/jsede/recosetch ... Alignment-free viral recombination and breakpoint detector using codon-phased syncmers, Gumbel/Kuiper validation, and unsampled ghost lineage detection
+
+
 
 
 
