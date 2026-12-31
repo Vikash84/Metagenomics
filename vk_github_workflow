@@ -65,9 +65,10 @@ https://github.com/gene2dis/mgap ... MGAP is a bioinformatics best-practice anal
 https://github.com/gene2dis/BugBuster ... Repository for general metagenomics Nextflow pipeline
 https://github.com/jsede/Viromics ... Reproducible Nextflow DSL2 viral amplicon WGS pipeline and zero-database genomic epidemiology dashboard for Illumina & ONT
 https://app.viromics.group/wiki
+https://phy.viromics.group/
 https://github.com/jsede/viralphy ... Zero-upload, client-side viral phylogenetics and genome workbench with editable vector PDF and lossless LZW TIFF export
 https://github.com/jsede/recosetch ... Alignment-free viral recombination and breakpoint detector using codon-phased syncmers, Gumbel/Kuiper validation, and unsampled ghost lineage detection
-
+https://github.com/jsede/pathogen-disco ... Nextflow DSL2 pipeline and taxonomy decision engine for clinical and wildlife cross-kingdom pathogen discovery
 
 
 
